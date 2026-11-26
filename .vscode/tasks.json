@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run PeerConnect Server Dashboard",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"run-server-dashboard.bat"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

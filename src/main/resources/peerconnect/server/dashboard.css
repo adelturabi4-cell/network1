@@ -1,0 +1,191 @@
+.dashboard {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #10191b;
+    -fx-padding: 17 22 20 22;
+}
+
+.dashboard .label {
+    -fx-text-fill: #edf6ef;
+}
+
+.dashboard .masthead {
+    -fx-padding: 0 0 13 0;
+    -fx-border-color: transparent transparent #324247 transparent;
+}
+
+.dashboard .brand {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.dashboard .muted {
+    -fx-text-fill: #a2b9b3;
+    -fx-font-size: 12px;
+}
+
+.dashboard .section-title {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+}
+
+.dashboard .card {
+    -fx-padding: 14;
+    -fx-background-color: #172325;
+    -fx-background-radius: 11;
+    -fx-border-color: #324247;
+    -fx-border-radius: 11;
+}
+
+.dashboard .server-status,
+.dashboard .count {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a2b9b3;
+    -fx-background-color: #1d2d2f;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10;
+}
+
+.dashboard .server-status:online {
+    -fx-text-fill: #99f5cf;
+    -fx-background-color: #24423c;
+}
+
+.dashboard .server-status:busy {
+    -fx-text-fill: #ffcc8d;
+}
+
+.dashboard .button,
+.dashboard .text-field {
+    -fx-min-height: 34px;
+    -fx-background-color: #1d2d2f;
+    -fx-background-radius: 5;
+    -fx-border-color: #324247;
+    -fx-border-radius: 5;
+    -fx-text-fill: #edf6ef;
+    -fx-prompt-text-fill: #a2b9b3;
+    -fx-highlight-fill: #36625a;
+    -fx-highlight-text-fill: #edf6ef;
+}
+
+.dashboard .button {
+    -fx-padding: 6 12;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.dashboard .button:hover {
+    -fx-background-color: #30494a;
+}
+
+.dashboard .button.primary {
+    -fx-background-color: #99f5cf;
+    -fx-border-color: transparent;
+    -fx-text-fill: #10191b;
+}
+
+.dashboard .button.primary:hover {
+    -fx-background-color: #c1ffe3;
+}
+
+.dashboard .button:disabled,
+.dashboard .text-field:disabled {
+    -fx-opacity: .56;
+}
+
+.dashboard .button:focused,
+.dashboard .text-field:focused,
+.dashboard .orbit:focused,
+.dashboard .event-log:focused,
+.dashboard .table-view:focused {
+    -fx-border-color: #ffcc8d;
+}
+
+.dashboard .orbit,
+.dashboard .table-view,
+.dashboard .event-log {
+    -fx-background-color: #111c1e;
+    -fx-border-color: #324247;
+}
+
+.dashboard .table-view {
+    -fx-padding: 0;
+    -fx-table-cell-border-color: transparent;
+    -fx-fixed-cell-size: 37px;
+}
+
+.dashboard .table-view .column-header-background,
+.dashboard .table-view .column-header,
+.dashboard .table-view .filler {
+    -fx-background-color: #223334;
+}
+
+.dashboard .table-view .column-header {
+    -fx-size: 35px;
+}
+
+.dashboard .table-view .column-header .label {
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0 0 0 10;
+    -fx-font-size: 12px;
+    -fx-text-fill: #a2b9b3;
+}
+
+.dashboard .table-row-cell {
+    -fx-background-color: #152123;
+    -fx-background-insets: 0;
+}
+
+.dashboard .table-row-cell:odd {
+    -fx-background-color: #192728;
+}
+
+.dashboard .table-row-cell:empty {
+    -fx-background-color: #111c1e;
+}
+
+.dashboard .table-row-cell:filled:selected {
+    -fx-background-color: #2b4b43;
+}
+
+.dashboard .table-cell {
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0 9;
+    -fx-text-fill: #edf6ef;
+}
+
+.dashboard .table-view .presence-online { -fx-text-fill: #99f5cf; }
+.dashboard .table-view .presence-busy { -fx-text-fill: #ffafaa; }
+.dashboard .table-view .presence-away { -fx-text-fill: #ffcc8d; }
+
+.dashboard .event-log {
+    -fx-padding: 0;
+    -fx-text-fill: #d7e5dd;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-highlight-fill: #36625a;
+    -fx-highlight-text-fill: #edf6ef;
+}
+
+.dashboard .event-log .content {
+    -fx-padding: 9;
+    -fx-background-color: #111c1e;
+    -fx-background-radius: 0;
+}
+
+.dashboard .scroll-pane,
+.dashboard .scroll-bar,
+.dashboard .scroll-bar .track {
+    -fx-background-color: #111c1e;
+}
+
+.dashboard .scroll-bar .thumb {
+    -fx-background-color: #324247;
+    -fx-background-insets: 2px;
+}
+
+.dashboard .scroll-bar .increment-button,
+.dashboard .scroll-bar .decrement-button {
+    -fx-opacity: 0;
+}
